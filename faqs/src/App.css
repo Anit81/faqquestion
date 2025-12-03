@@ -1,0 +1,80 @@
+
+.eneral{
+  margin-top: 50%;
+  border-radius: 10px;
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 90px;
+}
+.head{
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 15px;
+  padding-top: 30px;
+}
+.head span{
+  font-size: 23px;
+  font-weight: 900;
+}
+.head img{
+  width: 20px;
+}
+.minus-div{
+  display: flex;
+  align-content: space-between;
+  align-items: center;
+  justify-content: space-between;
+}
+.minus-div span{
+  font-size: 14px;
+  font-weight: 900;
+}
+.minus-div img{
+  width: 19px;
+}
+.frontend{
+  font-size: 12px;
+  width: 79%;
+  color:  hsl(292, 16%, 49%);
+}
+.plus-div{
+  display: flex;
+  align-content: space-between;
+  align-items: center;
+  justify-content: space-between;
+}
+.plus-div span{
+  font-size: 14px;
+  font-weight: 900;
+}
+.plus-div img{
+  width: 19px;
+}
+.last{
+  padding-bottom: 20px;
+}
+.line-throuh{
+  padding: 1px;
+  background-color: hsl(296, 13%, 78%);
+  opacity: 0.2;
+}
+@media (max-width:375px){
+   .eneral{
+    width: 150%;
+    margin-top: 120%;
+    
+   }
+   .minus-div span{
+    width: 80%;
+    font-size: 18px;
+   }
+   .frontend{
+  width: 85%;
+  font-size: 15px;
+}
+.plus-div span{
+  font-size: 18px;
+  width: 70%;
+}
+}

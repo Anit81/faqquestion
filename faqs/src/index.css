@@ -1,0 +1,15 @@
+body{
+  display: flex;
+  margin:0 auto;
+  width:35%;
+  align-items: center;
+  background-image: url(/back.png);
+  background-repeat: no-repeat;
+  background-color: hsl(275, 100%, 97%) ;
+}
+@media (max-width:375px){
+  body{
+    width: 50%;
+    margin-left: 30px;
+  }
+}
